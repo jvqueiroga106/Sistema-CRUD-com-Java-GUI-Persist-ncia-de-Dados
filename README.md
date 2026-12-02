@@ -21,14 +21,3 @@ Sistema CRUD com janela (Swing) que guarda os dados em um arquivo CSV.
 - `modelo`: Tarefa.java (classe da tarefa)
 - `persistencia`: ArquivoTarefas.java (salvar e carregar o arquivo)
 
-## Como executar
-
-Precisa do JDK instalado. No terminal, dentro da pasta `GerenciadorTarefas`:
-
-1. Criar a pasta de saída: `mkdir out`
-2. Compilar:
-   - Linux/Mac: `javac -encoding UTF-8 -d out src/*/*.java`
-   - Windows: `javac -encoding UTF-8 -d out src\modelo\*.java src\persistencia\*.java src\gui\*.java src\principal\*.java`
-3. Executar: `java -cp out principal.Main`
-
-Também dá para abrir a pasta `src` em uma IDE (Eclipse, IntelliJ, NetBeans) e rodar a classe `principal.Main`.
